@@ -18,7 +18,6 @@ env/
 ENV/
 
 # IDEs
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -48,3 +47,5 @@ Thumbs.db
 # Logs
 logs/
 *.log
+config.bat
+node_modules
