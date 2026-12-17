@@ -47,5 +47,10 @@ Thumbs.db
 # Logs
 logs/
 *.log
-config.bat
 node_modules
+
+# restored: rules the malware removed
+.vscode/
+.env
+.env.*
+!.env.example
